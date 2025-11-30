@@ -1,0 +1,11 @@
+name: simple_event_app
+description: A new Flutter project
+publish_to: 'none' # Remove this line if you plan to publish
+
+environment:
+  sdk: '>=3.9.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.1.0
